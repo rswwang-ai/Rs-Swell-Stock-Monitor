@@ -24,3 +24,9 @@
 ```bash
 pip install pyinstaller pywebview
 python 潮汐_v3.8.py --build-exe
+
+## ⚠️ 免責聲明
+本程式僅提供基本行情供參考，資料取自公開網站（期交所、證交所、Yahoo 股市／Yahoo Finance），可能延遲或有誤，不構成任何投資建議；完整資訊請以各交易所及專業平台為準。
+
+---
+*Made by Rs*
