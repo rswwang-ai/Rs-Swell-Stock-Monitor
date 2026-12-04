@@ -1,14 +1,14 @@
 @echo off
 cd /d "%~dp0"
-title 潮汐 打包成 EXE
+title 瀾 打包成 EXE
 echo ============================================
-echo   潮汐 Tide：打包成 EXE
+echo   瀾 Swell：打包成 EXE
 echo ============================================
 echo.
 set "SRC="
-for /f "delims=" %%f in ('dir /b /o:d "潮汐_v*.py" 2^>nul') do set "SRC=%%f"
+for /f "delims=" %%f in ('dir /b /o:d "瀾_v*.py" 2^>nul') do set "SRC=%%f"
 if not defined SRC (
-  echo 找不到 潮汐_v*.py，請把這個 bat 放在程式同一個資料夾。
+  echo 找不到 瀾_v*.py，請把這個 bat 放在程式同一個資料夾。
   pause
   exit /b 1
 )
